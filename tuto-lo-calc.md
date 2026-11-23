@@ -32,12 +32,10 @@ Plan :
 # Sélection et transformation
 
 - **Pour modifier** le contenu d'une cellule :
+	
 	- Se placer sur la cellule avec les flèches ou les combinaisons précédentes
-
 	- Écrire un nouveau contenu
-
 	- Sortir de la cellule (par une touche flèche ou Entrée)
-
 	- **Ctrl + Z** pour annuler une modification malheureuse
 
 - **Pour sélectionner** un groupe de cellule :
@@ -47,7 +45,7 @@ Plan :
 	- Se déplacer avec les flèches jusqu'à la dernière cellule souhaitée
 
 
-- **Pour sélectionner** tout le tableau :
+- **Pour sélectionner** toutes les données (sans les zones vides à droite et en bas) :
 
 	- **Ctrl + Début**
 	- Puis maintenir **Ctrl + Maj**
