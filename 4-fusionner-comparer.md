@@ -10,11 +10,11 @@ Fusionner et comparer des données tabulaires
 
 Plan :
 
-	1. [Prise en main de Libre Office Calc ](#t0-1)
 1. [Comparer deux feuilles de données](#t1)
-	1. [Fonction de recherche ](#t1-1)
-	2. [Comparer des jeux de données ](#t1-2)
-	3. [Evaluer la qualité respective des données ](#t1-3)
+	1. [Prise en main de Libre Office Calc ](#t1-1)
+	2. [Fonction de recherche ](#t1-2)
+	3. [Comparer des jeux de données ](#t1-3)
+	4. [Evaluer la qualité respective des données ](#t1-4)
 2. [Fusionner deux tableaux](#t2)
 	1. [Comparer les en-têtes et préparer le tableau Ponts ](#t2-1)
 	2. [Chercher les problèmes, comprendre les données ](#t2-2)
@@ -22,7 +22,12 @@ Plan :
 <!--FINET-->
 
 
-<a id='t0-1'/>
+<a id='t1'/>
+
+# Comparer deux feuilles de données
+[comment1]: <1> (TITRE1)
+
+<a id='t1-1'/>
 
 ## Prise en main de Libre Office Calc 
 
@@ -38,7 +43,7 @@ On a obtenu via les jeux de données ouvertes (*open-data*) plusieurs fichiers d
 	- PA : Palissy / Mérimée
 	- IA : Inventaire
 
-Le tout est rassemblé dans un tableau : [étape 1](https://github.com/sbiay/td-num-vnp/raw/main/tableurs/inventaire-pays-loire-complet-etape-1.ods) :
+Le tout est rassemblé dans un tableau : [étape 1](https://github.com/sbiay/td-num-vnp/raw/main/tableurs/inventaire-pays-loire-complet-etape-1.ods)
 
 - Télécharger le fichier
 - L'ouvrir dans LO Calc
@@ -47,12 +52,7 @@ Le tout est rassemblé dans un tableau : [étape 1](https://github.com/sbiay/td
 - Poser les filtres : **Ctrl + Maj + L**
 
 
-<a id='t1'/>
-
-# Comparer deux feuilles de données
-[comment2]: <2> (TITRE1)
-
-<a id='t1-1'/>
+<a id='t1-2'/>
 
 ## Fonction de recherche 
 
@@ -60,8 +60,8 @@ Le tout est rassemblé dans un tableau : [étape 1](https://github.com/sbiay/td
 
 Pour comparer les deux feuilles, on doit créer une fonction de **Recherche** :
 
-- Se placer dans la feuille Gertrude
-- Dans la dernière colonne disponible (`CR`) créer l'en-tête : `Gertrude`
+- Se placer dans la feuille **Mérimée**
+- Dans la dernière colonne disponible (`AX`) créer l'en-tête : `Gertrude`
 - Nous voulons que cette colonne nous renseigne de la façon suivante :
 	
 	
@@ -71,7 +71,7 @@ Pour comparer les deux feuilles, on doit créer une fonction de **Recherche** :
 C'est une information qu'il faut *calculer*.
 
 
-<a id='t1-2'/>
+<a id='t1-3'/>
 
 ## Comparer des jeux de données 
 
@@ -98,23 +98,22 @@ Est-ce normal ?
 
 
 `#N/D` signifie *no data* ou « valeur non disponible ».
-Ce n'est pas une erreur, cela signifie : l'identifiant que vous cherchez n'est pas dans la matrice de recherche --- il n'est pas dans la 1^re^ colonne de la feuille Mérimée.
+Ce n'est pas une erreur, cela signifie : *l'identifiant que vous cherchez n'est pas dans la matrice de recherche (la 1^re^ colonne de la feuille Mérimée)*.
 
 Appliquer la formule à toute la colonne :
 
-- Se placer en X2 > **Ctrl + C**
-- Se placer en X3 > Maintenir sur **Maj**
+- Se placer en AX2 > **Ctrl + C**
+- Se placer en AX3 > Maintenir sur **Maj**
 - Utiliser les flèches haut/bas pour sélectionner toutes les cases jusqu'en bas des données
 - **Ctrl + V**
 
 Certains identifiants sont trouvés ! Combien ? En créant un auto-filtre sur la colonne (Ctrl + Maj + L), vous pourrez manipuler les résultats et les compter facilement.
 
-
-### <6>
-
+<!--
 La réponse est 20.
 
 On constate donc que, sur les 108 items de Mérimée, seuls 20 sont dans l'Inventaire du patrimoine tel qu'exposé sur le site Gertrude et tel qu'on a pu le récupérer grâce à l'API.
+-->
 
 <span info="coupure">
 
@@ -125,11 +124,11 @@ Mais c'est possible : `=SI(SINA(RECHERCHEV(A2;$Gertrude.A:A;1;0);0)=0;0;1)`
 </span>
 
 
-<a id='t1-3'/>
+<a id='t1-4'/>
 
 ## Evaluer la qualité respective des données 
 
-### <7>
+### <6>
 
 Lorsque les deux bases contiennent une notice sous le même identifiant, laquelle est la meilleure ?
 
@@ -147,14 +146,14 @@ Est-il intéressant pour notre corpus de fusionner ces données ?
 <a id='t2'/>
 
 # Fusionner deux tableaux
-[comment6]: <7> (TITRE1)
+[comment6]: <6> (TITRE1)
 
 
 <a id='t2-1'/>
 
 ## Comparer les en-têtes et préparer le tableau Ponts 
 
-### <8>
+### <7>
 
 - Dupliquer la feuille Gertrude (clic droit sur l'onglet en bas de l'écran)
 
@@ -164,9 +163,12 @@ Est-il intéressant pour notre corpus de fusionner ces données ?
 
 - Renommer la première feuille en `Mérimée_brut`
 
-### <9>
 
-Il faut transformer la feuille **Mérimée** pour ordonner les informations de la même façon que dans la feuille **Ponts** :
+### <8>
+
+Il faut transformer la feuille **Mérimée** pour ordonner les informations de la même façon que dans la feuille **Ponts**…
+
+### <9>
 
 
 - A : identifiant
