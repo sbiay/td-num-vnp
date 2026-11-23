@@ -109,20 +109,6 @@ Appliquer la formule à toute la colonne :
 
 Certains identifiants sont trouvés ! Combien ? En créant un auto-filtre sur la colonne (Ctrl + Maj + L), vous pourrez manipuler les résultats et les compter facilement.
 
-<!--
-La réponse est 20.
-
-On constate donc que, sur les 108 items de Mérimée, seuls 20 sont dans l'Inventaire du patrimoine tel qu'exposé sur le site Gertrude et tel qu'on a pu le récupérer grâce à l'API.
--->
-
-<span info="coupure">
-
-**NB** : remplacer les résultats de recherche par des valeurs booléennes (si l'identifiant est trouvé, alors 1, sinon 0) est assez compliqué et ce n'est pas utile de l'apprendre
-
-Mais c'est possible : `=SI(SINA(RECHERCHEV(A2;$Gertrude.A:A;1;0);0)=0;0;1)`
-
-</span>
-
 
 <a id='t1-4'/>
 
@@ -132,13 +118,6 @@ Mais c'est possible : `=SI(SINA(RECHERCHEV(A2;$Gertrude.A:A;1;0);0)=0;0;1)`
 
 Lorsque les deux bases contiennent une notice sous le même identifiant, laquelle est la meilleure ?
 
-<span info="coupure">
-
-Les données de **Mérimée** sont plus complètes pour les *matériaux*, pour la *chronologie*, pour l'*état de la construction*.
-
-On sait que les données de **Gertrude** contiennent un *plus grand nombre de notices*. Elles sont *signées* par un chercheur de l'inventaire (textes identiques non signés dans Mérimée).
-
-</span>
 
 Est-il intéressant pour notre corpus de fusionner ces données ?
 
@@ -195,8 +174,6 @@ Il faut transformer la feuille **Mérimée** pour ordonner les informations de l
 - V : chercheur/2
 - W : chercheur/3
 
-<!--une fois les colonnes ordonnées on arrive à l'étape 1bis, cachée sur Madoc-->
-
 
 ### <10>
 
@@ -212,14 +189,6 @@ Une fois les colonnes de **Mérimée_2** ordonnées comme celles de **Ponts**, o
  Félicitations !!!
 
 Vous avez correctement fusionné deux tableaux et atteint l'étape 2 !
-
-<!--
-
-Pour retrouver le résultat : 
-
-https://github.com/sbiay/td-num-vnp/raw/refs/heads/main/tableurs/inventaire-pays-loire-complet-etape-2.ods
-
--->
 
 
 <a id='t2-2'/>
@@ -239,19 +208,6 @@ Copier-coller les coordonnées de géolocalisation du pont dans Google Maps pour
 
 Un clic droit sur Google Maps permet d'afficher la commune, mais attention ! le code est le code postal, non le code INSEE…
 
-<span info="coupure">
-
-Le pont ferroviaire (IA17047185) est donc localisé ainsi :
-
-- Commune 1 : L'Île-d'Elle, 85111
-- Commune 2 : Marans, 17218
-
-Ajouter des colonnes à Ponts :
-
-- `commune/2` en **K**
-- `insee/2` en **L**
-
-</span>
 
 ### <14>
 
@@ -276,10 +232,4 @@ Ou encore le Pont - D 210, Blandouet :
 
 Même question…
 
-<span info="coupure">
 
-1. Les deux ponts sont voisins l'un de l'autre
-
-2. Ils sont situés sur la même route départementale de part et d'autre de la commune
-
-</span>

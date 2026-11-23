@@ -23,7 +23,6 @@ Plan :
 <!--FINET-->
 
 
-
 <a id='t1'/>
 
 # Principes des données relationnelles
@@ -170,23 +169,6 @@ Pour avoir sur chaque ligne un identifiant et un seul matériau, on fait appel a
 - Replace with : `$1$2\n$1\t`
 
 
-<span info="coupure">
-
-<!--Version avec Notepad-->
-
-Pour avoir sur chaque ligne un identifiant et un seul matériau, on fait appel aux **expressions régulières**
-
-- Copier toutes les données (sans les en-têtes) dans [Sublime Text](https://www.sublimetext.com/download)
-
-- On veut remplacer chaque point-virgule par l'identifiant du début de la ligne
-
-- Find : `([IP]A\d+)(\t[^;\r]+);\s?` **NB** : ne pas copier-coller le signe `^` dans Notepad++ ; il faut le retaper à la main
-
-- Replace with : `$1$2\r\n$1\t`
-
-</span>
-
-
 ### <10>
 
 - Vérifier la propreté du résultat (nettoyer à la main si besoin)
@@ -194,18 +176,6 @@ Pour avoir sur chaque ligne un identifiant et un seul matériau, on fait appel a
 
 	- Find : `\s\n`
 	- Replace All : `\n`
-
-<span info="coupure">
-
-<!--Version avec Notepad-->
-
-- Vérifier la propreté du résultat (nettoyer à la main si besoin)
-- Il y a des espaces invisibles en fin de ligne
-
-	- Find : `\s\r`
-	- Replace All : `\r`
-
-</span>
 
 
 <a id='t2-3'/>
