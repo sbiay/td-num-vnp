@@ -195,6 +195,8 @@ Il faut transformer la feuille **Mérimée** pour ordonner les informations de l
 - V : chercheur/2
 - W : chercheur/3
 
+<!--une fois les colonnes ordonnées on arrive à l'étape 1bis, cachée sur Madoc-->
+
 
 ### <10>
 
@@ -207,7 +209,7 @@ Une fois les colonnes de **Mérimée_2** ordonnées comme celles de **Ponts**, o
 
 ### <11>
 
-Félicitations !!!
+ Félicitations !!!
 
 Vous avez correctement fusionné deux tableaux et atteint l'étape 2 !
 
@@ -235,7 +237,9 @@ Quelle solution proposez-vous ?
 
 Copier-coller les coordonnées de géolocalisation du pont dans Google Maps pour visualiser l'environnement du pont.
 
-Un clic droit sur Google Maps permet d'afficher la commune, mais attention ! le code est le code postal, non le code INSEE.
+Un clic droit sur Google Maps permet d'afficher la commune, mais attention ! le code est le code postal, non le code INSEE…
+
+<span info="coupure">
 
 Le pont ferroviaire (IA17047185) est donc localisé ainsi :
 
@@ -247,10 +251,14 @@ Ajouter des colonnes à Ponts :
 - `commune/2` en **K**
 - `insee/2` en **L**
 
+</span>
+
+### <14>
+
 Corriger aussi les INSEE erronés pour la ville de Mayenne…
 
 
-### <14>
+### <15>
 
 On trouve des ponts ayant les mêmes coordonnées et le même nom, mais pas le même identifiant…
 
