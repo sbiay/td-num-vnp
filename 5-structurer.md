@@ -34,7 +34,7 @@ Plan :
 
 ### <2>
 
-De la structuration des données dépendent les possibilités d'exploitation **3 modèles logiques** de structuration des données existent :
+De la structuration des données dépendent les possibilités d'exploitation. **3 modèles logiques** de structuration des données existent :
 
 1. Modèles en tables
 2. Modèle en arbre
@@ -161,7 +161,7 @@ Pour créer la relation multiple entre pont et matériaux, il faut procéder en 
 
 Pour avoir sur chaque ligne un identifiant et un seul matériau, on fait appel aux **expressions régulières**
 
-- Copier toutes les données (sans les en-têtes) dans [Sublime Text](https://www.sublimetext.com/download)
+- Copier toutes les données (sans les en-têtes) dans [Sublime Text](https://www.sublimetext.com/download)
 
 - On veut remplacer chaque point-virgule par l'identifiant du début de la ligne
 
@@ -256,3 +256,4 @@ Et avez d'ores-et-déjà obtenu **14 points** pour l'évaluation !
 Vous pouvez me poser des questions à tout moment si vous avez un doute sur la marche à suivre.
 
 Il faut me remettre les fichiers le **14 décembre au plus tard**.
+
