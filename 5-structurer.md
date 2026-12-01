@@ -18,7 +18,6 @@ Plan :
 	1. [Table des matériaux ](#t2-1)
 	2. [1. Transformer les données ](#t2-2)
 	3. [2. Identifier chaque matériau ](#t2-3)
-	4. [Créer de nouvelles tables ](#t2-4)
 
 <!--FINET-->
 
@@ -232,28 +231,24 @@ Vous êtes devenus de véritables ingénieurs de la donnée patrimoniale !
 Et avez d'ores-et-déjà obtenu **14 points** pour l'évaluation !
  à condition d'avoir bien accompli les tâches précédentes et de remettre un fichier propre (supprimer les tables ayant servi de brouillon, par exemple).
 
-
-<a id='t2-4'/>
-
-## Créer de nouvelles tables 
-
 ### <16>
 
-- Filtrer les données pour les limiter au département de la **Sarthe**
-
-- Pour avoir 17/20 : créer une table spécifique pour les **Personnes** :
+- Pour avec 16/20, ajouter à la table `relations_matérialité` des colonnes pour afficher, via la fonction RECHERCHEV :
 	
-	- *Attention* : la même personne a pu intervenir sur plusieurs ponts, c'est donc une relation multiple, comme les matériaux
-	
-	- *Conseil* : travailler à la main sera plus efficace qu'avec des expressions régulières
-
-- Pour avoir 20/20 : créer une table pour les **Datations**
+	- Le nom du pont
+	- La commune
+	- Le département
 
 
 ### <17>
 
+- Pour avoir 19/20 : créer une table spécifique pour les **Personnes** :
+	
+	- Filtrer les données pour les limiter au département de la **Sarthe** (29 enregistrements)
 
-Vous pouvez me poser des questions à tout moment si vous avez un doute sur la marche à suivre.
+	- *Attention* : la même personne a pu intervenir sur plusieurs ponts, c'est donc une relation multiple, comme les matériaux
+	
+	- *Conseil* : travailler à la main sera plus efficace qu'avec des expressions régulières
 
-Il faut me remettre les fichiers le **14 décembre au plus tard**.
+Il faut m'envoyer votre fichier par mail le **14 décembre au plus tard**.
 
